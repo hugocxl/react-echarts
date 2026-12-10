@@ -1,0 +1,17 @@
+{
+	"name": "React ECharts",
+	"short_name": "React ECharts",
+	"description": "ECharts for React",
+	"start_url": "/react-echarts/",
+	"scope": "/react-echarts/",
+	"display": "browser",
+	"background_color": "#111111",
+	"theme_color": "#111111",
+	"icons": [
+		{
+			"src": "/react-echarts/icon-192.png",
+			"sizes": "192x192",
+			"type": "image/png"
+		}
+	]
+}

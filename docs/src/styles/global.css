@@ -1,0 +1,17 @@
+/* Accessibility fixes on top of the Nextra theme. */
+
+/* The theme's light code colours fall under 4.5:1 on the code background. */
+:root:not(.dark) {
+	--shiki-token-string: #1e7734;
+	--shiki-token-constant: #1668ba;
+}
+
+/* So does a link inside inline code, such as the prop names in the tables. */
+:root:not(.dark) a code {
+	color: #005fcc;
+}
+
+/* The "Scroll to top" button stays focusable while it is hidden. */
+.nextra-toc button[aria-hidden='true'] {
+	visibility: hidden;
+}
