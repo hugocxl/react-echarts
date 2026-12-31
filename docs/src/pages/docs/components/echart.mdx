@@ -50,6 +50,40 @@ function App() {
 }
 ```
 
+### ECharts GL (`graphGL`)
+
+Graph GL series are rendered by the [echarts-gl](https://github.com/ecomfe/echarts-gl) extension. Install it alongside `echarts` and import it once so that it registers its charts. The `series` prop then accepts `type: 'graphGL'` with typed options.
+
+```bash
+npm install echarts echarts-gl
+```
+
+```tsx copy
+import { EChart } from '@kbox-labs/react-echarts'
+import 'echarts-gl'
+
+function App() {
+  return (
+    <EChart
+      style={{ height: '600px', width: '100%' }}
+      series={[
+        {
+          type: 'graphGL',
+          layout: 'forceAtlas2',
+          forceAtlas2: { GPU: true },
+          nodes: [
+            { name: 'A', x: 0, y: 0, symbolSize: 12 },
+            { name: 'B', x: 100, y: 100, symbolSize: 8 }
+          ],
+          links: [{ source: 'A', target: 'B', value: 1 }],
+          roam: true
+        }
+      ]}
+    />
+  )
+}
+```
+
 ## API
 
 ```ts
