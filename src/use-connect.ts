@@ -1,4 +1,4 @@
-import { connect, disconnect } from 'echarts/core'
+import { connect, disconnect } from 'echarts/core.js'
 import { useState } from 'react'
 
 export const useConnect = (group: string) => {
