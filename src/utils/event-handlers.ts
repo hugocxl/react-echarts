@@ -1,4 +1,4 @@
-import type { ECharts } from 'echarts/core'
+import type { ECharts } from 'echarts/core.js'
 import type { EChartsEvent, EChartsEventProp } from '../events'
 import type { UseEChartsOptions } from '../use-echarts'
 

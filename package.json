@@ -6,10 +6,28 @@
   "author": "Hugo Corta <corta.hugo@gmail.com>",
   "homepage": "https://hugocxl.github.io/react-echarts/",
   "license": "MIT",
-  "main": "dist/index.js",
-  "module": "dist/index.mjs",
-  "require": "dist/index.js",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "require": "dist/index.cjs",
   "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./dist/index.mjs": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "type": "module",
   "private": false,
   "repository": {
     "type": "git",
@@ -31,6 +49,7 @@
     "test": "vitest run",
     "test:dev": "vitest dev -u",
     "test:coverage": "vitest run --coverage",
+    "test:exports": "tsup && node scripts/verify-package-exports.mjs",
     "clean": "rm -rf dist && rm -rf node_modules",
     "prepare": "husky",
     "release": "changeset publish",

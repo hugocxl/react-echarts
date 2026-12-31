@@ -7,7 +7,7 @@ import { setupEventHandlers } from './utils/event-handlers'
 // Types
 import type { EChartEventsProps } from './events'
 import type { EChartsOption, SetOptionOpts } from 'echarts'
-import type { init, ECharts, use as echartsUse } from 'echarts/core'
+import type { init, ECharts, use as echartsUse } from 'echarts/core.js'
 
 export type UseEChartsOptions = EChartEventsProps &
 	SetOptionOpts &
