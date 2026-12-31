@@ -28,6 +28,7 @@
   "scripts": {
     "dev": "tsup --format=esm,cjs --no-dts --watch",
     "build": "tsup",
+    "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:dev": "vitest dev -u",
     "test:coverage": "vitest run --coverage",
